@@ -1,3 +1,95 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Automatic1111 Stable Diffusion Web UI for RTX 5000 and Older GPUs
+
+**The SECourses version of Automatic1111 with Torch 2.8, CUDA 12.9 and xFormers, tested on an RTX 5090 and installed on Windows, RunPod or Massed Compute with one click.**
+
+<a href="https://www.patreon.com/posts/86307255"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Automatic1111 SD Web UI 1-Click Installer: SDXL, ControlNet, xFormers"></a>
+<a href="https://furkangozukara.com/apps/automatic1111-sd-web-ui-1-click-installer-sdxl-controlnet-xformers/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=AZg6vzWHOTA"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Automatic1111 SD Web UI 1-Click Installer: SDXL, ControlNet, xFormers](https://www.patreon.com/posts/86307255)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [AUTOMATIC1111/stable-diffusion-webui](https://github.com/AUTOMATIC1111/stable-diffusion-webui)
+
+Automatic1111 is the classic web interface for Stable Diffusion 1.5 and SDXL. This repository starts from the latest official version of the AUTOMATIC1111 project, and SECourses changed only what was needed to run it on current GPUs and libraries.
+
+The Patreon installer sets up the Web UI together with ADetailer, ControlNet and Deforum. An optional downloader fetches the ControlNet models. If you want an interface that still gets new features, look at Forge NEO in the related posts.
+
+## What you get
+
+- Based on the latest official Automatic1111 with a minimal set of changes
+- Runs on RTX 1000 to RTX 5000 series cards and on cloud GPUs such as H100, B200 and RTX PRO 6000
+- ADetailer, ControlNet and Deforum are installed for you
+- xFormers is on from the first start on Windows and Linux
+- The app starts without downloading a model first
+- The installer uses uv, so a fresh setup is much faster than before
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=AZg6vzWHOTA"><img src="https://img.youtube.com/vi/AZg6vzWHOTA/maxresdefault.jpg" width="100%" alt="Make AI Images on Your Own GPU: Stable Diffusion Automatic1111 Install to First Image (2022)"></a><br><a href="https://www.youtube.com/watch?v=AZg6vzWHOTA"><b>Make AI Images on Your Own GPU: Stable Diffusion Automatic1111 Install to First Image (2022)</b></a><br><a href="https://furkangozukara.com/videos/easiest-way-to-install-run-stable-diffusion-web-ui-on-pc-by-using/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=kvxX6NrPtEk"><img src="https://img.youtube.com/vi/kvxX6NrPtEk/maxresdefault.jpg" width="100%" alt="Almost Double Your Stable Diffusion Speed With TensorRT: The Full 2023 Automatic1111 Guide"></a><br><a href="https://www.youtube.com/watch?v=kvxX6NrPtEk"><b>Almost Double Your Stable Diffusion Speed With TensorRT: The Full 2023 Automatic1111 Guide</b></a><br><a href="https://furkangozukara.com/videos/almost-double-your-stable-diffusion-speed-with-tensorrt-the-full-2023/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=3E5fhFQUVLo"><img src="https://img.youtube.com/vi/3E5fhFQUVLo/maxresdefault.jpg" width="100%" alt="Scannable QR Code Art, Object Removal and Outpainting: Stable Diffusion ControlNet 1.1 Guide (2023)"></a><br><a href="https://www.youtube.com/watch?v=3E5fhFQUVLo"><b>Scannable QR Code Art, Object Removal and Outpainting: Stable Diffusion ControlNet 1.1 Guide (2023)</b></a><br><a href="https://furkangozukara.com/videos/scannable-qr-code-art-object-removal-and-outpainting-stable-diffusion/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=8Qf4x3-DFf4"><img src="https://img.youtube.com/vi/8Qf4x3-DFf4/maxresdefault.jpg" width="100%" alt="No GPU? Run Automatic1111 and Every ControlNet Model on a Cheap RunPod Cloud GPU (2024)"></a><br><a href="https://www.youtube.com/watch?v=8Qf4x3-DFf4"><b>No GPU? Run Automatic1111 and Every ControlNet Model on a Cheap RunPod Cloud GPU (2024)</b></a><br><a href="https://furkangozukara.com/videos/no-gpu-run-automatic1111-and-every-controlnet-model-on-a-cheap-runpod/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=mDW4zqh8R40"><img src="https://img.youtube.com/vi/mDW4zqh8R40/maxresdefault.jpg" width="100%" alt="Run SDXL Without Your Own GPU: Automatic1111 on a 29-Cent-per-Hour Cloud RTX 3090 (RunPod, 2023)"></a><br><a href="https://www.youtube.com/watch?v=mDW4zqh8R40"><b>Run SDXL Without Your Own GPU: Automatic1111 on a 29-Cent-per-Hour Cloud RTX 3090 (RunPod, 2023)</b></a><br><a href="https://furkangozukara.com/videos/run-sdxl-without-your-own-gpu-automatic1111-on-a-29-cent-per-hour/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=lMQ7DIPmrfI"><img src="https://img.youtube.com/vi/lMQ7DIPmrfI/maxresdefault.jpg" width="100%" alt="Better Hands and Details in Stable Diffusion With 1 Free Extension: PAG in Automatic1111 (2024)"></a><br><a href="https://www.youtube.com/watch?v=lMQ7DIPmrfI"><b>Better Hands and Details in Stable Diffusion With 1 Free Extension: PAG in Automatic1111 (2024)</b></a><br><a href="https://furkangozukara.com/videos/better-hands-and-details-in-stable-diffusion-with-1-free-extension/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Automatic1111 SD Web UI 1-Click Installer: SDXL, ControlNet, xFormers](https://furkangozukara.com/apps/automatic1111-sd-web-ui-1-click-installer-sdxl-controlnet-xformers/): Automatic1111 SD Web UI 1-click installer V13 for Windows, RunPod and Massed Compute with ADetailer, ControlNet, Deforum and xFormers, tested on an RTX 5090.
+- [Stable Diffusion Tutorials, Automatic1111 Web UI & Google Colab Guides, DreamBooth, Textual Inversion / Embedding, LoRA, AI Upscaling, Video to Anime](https://furkangozukara.com/playlists/stable-diffusion-tutorials-automatic1111-web-ui-google-colab-guides/): Stable Diffusion Tutorials - Automatic1111 and Google Colab Guides - DreamBooth Training - Textual Inversion - Text Embedding - LoRA Training - AI Upscaling -.
+- [Stable Diffusion XL (SDXL) Tutorials, Guides, Tips, Tricks, News and Information](https://furkangozukara.com/playlists/stable-diffusion-xl-sdxl-tutorials-guides-tips-tricks-news-and/): Stable Diffusion XL (SDXL) tutorials: install and run SDXL locally on Windows, in ComfyUI or Automatic1111, on Google Colab, Kaggle or RunPod.
+- [How to Fix CUDA and C++ Build Errors for Python AI Apps on Windows](https://furkangozukara.com/guides/fix-cuda-cpp-build-errors-python-ai-windows/): Fix CUDA and C++ build errors in Python AI apps on Windows: set up Visual Studio, MSVC, CUDA 13.1 and 12.9.1, cuDNN, Python and PATH order the right way.
+- [AI Image Generation and Editing Apps](https://furkangozukara.com/topics/ai-image/): Text-to-image and image editing apps and guides: Qwen Image, FLUX, HiDream, SANA, Forge, Automatic1111, InstantID, IC-Light, background removal and more.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Stable Diffusion WebUI Forge NEO: 1-Click Installer for Windows & Cloud](https://www.patreon.com/posts/138694680)**: Forge NEO is the up-to-date, maintained Forge Web UI; the installer sets it up with Torch 2.13.0, CUDA 13 and precompiled xFormers and Flash Attention. ([guide](https://furkangozukara.com/apps/stable-diffusion-webui-forge-neo-1-click-installer-for-windows-cloud/))
+- **[Stable Diffusion WebUI Forge Classic: 1-Click Maintained Automatic1111](https://www.patreon.com/posts/138680643)**: Forge Classic is the up-to-date, maintained Automatic1111 Web UI; its smart launcher adds GPU-specific optimization flags automatically. ([guide](https://furkangozukara.com/apps/stable-diffusion-webui-forge-classic-1-click-maintained-automatic1111/))
+- **[Automatic1111 SD Web UI Free Kaggle Notebook: SDXL & ControlNet](https://www.patreon.com/posts/88714330)**: Automatic1111 SD Web UI notebook that lets you run it on a free Kaggle account like on your own PC, with SDXL, ControlNet, Reactor and ADetailer support. ([guide](https://furkangozukara.com/apps/automatic1111-sd-web-ui-free-kaggle-notebook-sdxl-controlnet/))
+- **[AI Requirements Installers: 1-Click Windows & Ubuntu PC Setup](https://www.patreon.com/posts/172290854)**: AI Requirements Installers make a Windows or Ubuntu PC ready for local AI apps: NVIDIA driver, Python 3.10 to 3.14, CUDA 13.2, cuDNN 9.20 and C++ tools. ([guide](https://furkangozukara.com/apps/ai-requirements-installers-1-click-windows-ubuntu-pc-setup/))
+
+## ❓ Questions and answers
+
+**Where do I download the Automatic1111 installer?**
+
+The zip file is attached to the [Automatic1111 post on Patreon](https://www.patreon.com/posts/86307255). It has scripts for Windows, RunPod and Massed Compute.
+
+**Does Automatic1111 work on RTX 5000 series GPUs?**
+
+Yes, with this version. It runs on Torch 2.8 with CUDA 12.9 and xFormers, supports GPUs from the RTX 1000 to the RTX 5000 series, and was tested on an RTX 5090.
+
+**Where do I put the models?**
+
+Stable Diffusion models go into models/Stable-diffusion. ControlNet models go into extensions/sd-webui-controlnet/models.
+
+**Is Automatic1111 still developed?**
+
+SECourses calls it very old and keeps it for people who still use it. The recommended interface with ongoing updates is [Forge NEO](https://www.patreon.com/posts/138694680).
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # 1 Click Installer for Automatic1111 SD Web UI, SDXL, ControlNet, All ControlNet Models, Full xFormers and Latest Libraries Support for RTX 5000 Series GPUs and All Other GPUs With Torch 2.8 and CUDA 12.9
 
 ## https://www.patreon.com/posts/86307255
